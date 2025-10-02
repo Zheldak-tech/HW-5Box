@@ -16,19 +16,19 @@ public class Box {
         this.thing = null;
         this.open = false;
     }
+
     public boolean OpenBox() {
         System.out.println("Коробка открыта");
         this.open = true;
         return true;
     }
+
     public boolean CloseBox() {
         System.out.println("Коробка закрыта");
         this.open = false;
         return false;
-        //public void changeColor (String color){
-          // this.color = newColor;
-            //System.out.println("Коробка перекрашена в: " + newColor);
     }
+
     public void putItem(String newItem) {
         if (!open) {
             System.out.println("Нельзя положить предмет — коробка закрыта!");
@@ -54,9 +54,16 @@ public class Box {
         System.out.println("Из коробки вынут предмет: " + thing);
         thing = null;
     }
+
     public void info() {
         System.out.println("Данная коробка цвета: " + color + ", в ней хранится: " + thing + " , она открыта?: " + open);
         System.out.println();
     }
+
+    public void changeColor(String color) {
+        this.color = color;
+        System.out.println("Коробка перекрашена в: " + color);
+    }
 }
+
 

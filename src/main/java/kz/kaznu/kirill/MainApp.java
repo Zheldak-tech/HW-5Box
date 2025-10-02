@@ -9,5 +9,7 @@ public class MainApp {
         box.removeItem();
         box.CloseBox();
         box.info();
+        box.changeColor("red");
+        box.info();
     }
 }
